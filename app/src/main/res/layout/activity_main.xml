@@ -36,6 +36,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
+        android:progressTint="#00C7AB"
+        android:thumbTint="#00C7AB"
         android:max="40"
         android:min="0" />
 
